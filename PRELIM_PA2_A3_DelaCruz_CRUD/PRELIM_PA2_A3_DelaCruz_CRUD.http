@@ -1,0 +1,6 @@
+@PRELIM_PA2_A3_DelaCruz_CRUD_HostAddress = http://localhost:5186
+
+GET {{PRELIM_PA2_A3_DelaCruz_CRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
